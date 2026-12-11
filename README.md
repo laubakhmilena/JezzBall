@@ -2,6 +2,18 @@
 
 ![Главное меню JezzBall в Chromium](docs/screenshots/start.webp)
 
+<details>
+<summary>Другие игровые экраны</summary>
+
+![Выбор главы и уровня](docs/screenshots/02-chapter-map.webp)
+
+![Захват территории: игровой уровень](docs/screenshots/03-level-play.webp)
+
+![Достижения уровня](docs/screenshots/04-level-achievements.webp)
+
+</details>
+
+
 ## Краткое описание
 
 Браузерная аркада, где нужно отгородить часть поля и не дать шарам разбить строящуюся линию.
