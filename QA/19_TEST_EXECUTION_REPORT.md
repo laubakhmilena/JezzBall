@@ -10,4 +10,4 @@
 
 Это результат исторической проверки, а не отчёт о запуске нынешней ветки или о личном ручном прохождении автора.
 
-[Список дефектов](14_BUG_REPORTS.md) · [Первоначальный отчёт](https://github.com/laubakhmilena/JezzBall/blob/1ddcbbc976b72375849e7dfbff962504021ffb76/QA/19_TEST_EXECUTION_REPORT.md)
+[Список дефектов](10_TEST_CASES.md#найденные-ошибки) · [Первоначальный отчёт](https://github.com/laubakhmilena/JezzBall/blob/1ddcbbc976b72375849e7dfbff962504021ffb76/QA/19_TEST_EXECUTION_REPORT.md)
