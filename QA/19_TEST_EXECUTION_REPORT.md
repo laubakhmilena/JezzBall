@@ -1,26 +1,13 @@
-# 19 — Test Execution Report
+# Итоги проверки JezzBall
 
-**Build:** `SRC-20260717-4409e8e0-13a792df-8f215fa7`  
-**Environment/date:** Chromium 144, Linux x86_64, 2026-07-17 UTC.
+**Сборка:** `SRC-20260717-4409e8e0-13a792df-8f215fa7`. **Дата:** 17 июля 2026 года. Проверка проводилась в Chromium 144 на Linux.
 
-## Metrics
-| Total | Passed | Failed | Blocked | Not Run | Not Applicable |
-|---:|---:|---:|---:|---:|---:|
-| 94 | 16 | 2 | 10 | 66 | 0 |
+Из 94 сценариев **16 прошли, 2 не прошли, 10 были заблокированы, 66 не запускались**.
 
-**Executed pass rate:** `16/(16+2) = 88.9%`. BLOCKED/NOT_RUN are excluded from this percentage and remain visible.
+- В отдельной тестовой копии проверили проведение линии, перезапуск, подтверждение выхода и локальное сохранение.
+- Два сценария не прошли из-за проблем с файлами пакета. В исходном виде пакет не был готов к выпуску.
+- Реальные функции площадки не удалось проверить. Полный путь до победы или поражения не проходили.
 
-## Per-module summary
-- Build/assets: 2 FAIL.
-- Limited browser smoke/core/UI/save/viewport: 16 PASS.
-- Real platform integration: 10 BLOCKED.
-- Full gameplay/progression/economy/a11y/performance: mostly NOT_RUN.
+Это результат исторической проверки, а не отчёт о запуске нынешней ветки или о личном ручном прохождении автора.
 
-## Smoke/critical path
-Smoke is incomplete and fails release gate due packaging/assets; no full win/fail path was completed. Core line action, restart, leave confirmation and local persistence were observed.
-
-## Defects
-2 confirmed: S1=1, S2=0, S3=1, S4=0. Potential defects are not counted.
-
-## Confidence
-Low-to-medium for core bootstrap/UI and local save; low for overall release because the supplied build is incomplete and critical gameplay/platform scope is unexecuted.
+[Список дефектов](14_BUG_REPORTS.md) · [Первоначальный отчёт](https://github.com/laubakhmilena/JezzBall/blob/1ddcbbc976b72375849e7dfbff962504021ffb76/QA/19_TEST_EXECUTION_REPORT.md)
